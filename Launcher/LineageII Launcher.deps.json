@@ -10,18 +10,44 @@
       "LineageII Launcher/1.0.0": {
         "dependencies": {
           "Hardcodet.NotifyIcon.Wpf": "2.0.1",
+          "Microsoft.Web.WebView2": "1.0.4370.26",
           "SharpCompress": "0.48.1",
-          "WpfInterfaceControl": "1.0.0"
+          "WpfInterfaceControl": "1.0.0",
+          "Microsoft.Web.WebView2.Core": "1.0.4370.26",
+          "Microsoft.Web.WebView2.WinForms": "1.0.4370.26",
+          "Microsoft.Web.WebView2.Wpf": "1.0.4370.26",
+          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.87"
         },
         "runtime": {
           "LineageII Launcher.dll": {}
+        }
+      },
+      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
+        "runtime": {
+          "Microsoft.Windows.SDK.NET.dll": {
+            "assemblyVersion": "10.0.19041.38",
+            "fileVersion": "10.0.19041.86"
+          },
+          "WinRT.Runtime.dll": {
+            "assemblyVersion": "2.3.1.0",
+            "fileVersion": "2.3.1.54291"
+          }
         }
       },
       "Hardcodet.NotifyIcon.Wpf/2.0.1": {
         "runtime": {
           "lib/net8.0-windows7.0/Hardcodet.NotifyIcon.Wpf.dll": {
             "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.1.2717"
+            "fileVersion": "2.0.1.2717",
+            "localPath": "Hardcodet.NotifyIcon.Wpf.dll"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2/1.0.4370.26": {
+        "native": {
+          "runtimes/win-x64/native/WebView2Loader.dll": {
+            "fileVersion": "1.0.4370.26",
+            "localPath": "WebView2Loader.dll"
           }
         }
       },
@@ -29,7 +55,8 @@
         "runtime": {
           "lib/net10.0/SharpCompress.dll": {
             "assemblyVersion": "0.48.1.0",
-            "fileVersion": "0.48.1.0"
+            "fileVersion": "0.48.1.0",
+            "localPath": "SharpCompress.dll"
           }
         }
       },
@@ -38,6 +65,30 @@
           "WpfInterfaceControl.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Core/1.0.4370.26": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Core.dll": {
+            "assemblyVersion": "1.0.4370.26",
+            "fileVersion": "1.0.4370.26"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.WinForms/1.0.4370.26": {
+        "runtime": {
+          "Microsoft.Web.WebView2.WinForms.dll": {
+            "assemblyVersion": "1.0.4370.26",
+            "fileVersion": "1.0.4370.26"
+          }
+        }
+      },
+      "Microsoft.Web.WebView2.Wpf/1.0.4370.26": {
+        "runtime": {
+          "Microsoft.Web.WebView2.Wpf.dll": {
+            "assemblyVersion": "1.0.4370.26",
+            "fileVersion": "1.0.4370.26"
           }
         }
       }
@@ -49,12 +100,24 @@
       "serviceable": false,
       "sha512": ""
     },
+    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
+      "type": "runtimepack",
+      "serviceable": false,
+      "sha512": ""
+    },
     "Hardcodet.NotifyIcon.Wpf/2.0.1": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-dtxmeZXzV2GzSm91aZ3hqzgoeVoARSkDPVCYfhVUNyyKBWYxMgNC0EcLiSYxD4Uc4alq/2qb3SmV8DgAENLRLQ==",
       "path": "hardcodet.notifyicon.wpf/2.0.1",
       "hashPath": "hardcodet.notifyicon.wpf.2.0.1.nupkg.sha512"
+    },
+    "Microsoft.Web.WebView2/1.0.4370.26": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fCmdjhw8Gg+cbvEkyF+ygObcByFk35WVxTUmLkjSwjhDuLg4V9P7EVPn3rj3g9M2I3WHes/efHS2tIpGX/NCEA==",
+      "path": "microsoft.web.webview2/1.0.4370.26",
+      "hashPath": "microsoft.web.webview2.1.0.4370.26.nupkg.sha512"
     },
     "SharpCompress/0.48.1": {
       "type": "package",
@@ -65,6 +128,21 @@
     },
     "WpfInterfaceControl/1.0.0": {
       "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.Core/1.0.4370.26": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.WinForms/1.0.4370.26": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Web.WebView2.Wpf/1.0.4370.26": {
+      "type": "reference",
       "serviceable": false,
       "sha512": ""
     }
